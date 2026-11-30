@@ -6,8 +6,8 @@
   "description": "HL7 Denmark Template - for use with HL7 Denmark-published FHIR IGs",
   "author": "http://github.com/hl7dk",
   "canonical": "http://github.com/hl7dk/dk-ig-template",
-  "base": "fhir.base.template",
+  "base": "fhir2.base.template",
   "dependencies": {
-    "fhir.base.template": "current"
+    "fhir2.base.template": "current"
   }
 }
